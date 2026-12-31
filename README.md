@@ -7,7 +7,6 @@ Abaqus/Explicit user material subroutine (VUMAT) used for the simulations in
 | File | Description |
 |---|---|
 | `vumat_sucrose_cel_band.f` | VUMAT for sucrose with an embedded sub-grid shear band (fixed-form Fortran) |
-| `user_sub.f` | Earlier VUHARD subroutine, not used for the results in the paper |
 
 ## Model
 
